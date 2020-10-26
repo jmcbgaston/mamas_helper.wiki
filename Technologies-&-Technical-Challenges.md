@@ -9,7 +9,7 @@ MongoDB is a non-relational database that stores data in a document style on the
 Technical Challenges: 
 * Implementing Amazon API and Facebook/Gmail integration
 
-**Frontend: React Native, React, Redux**
+**Frontend: React, Redux**
 
 Since the goal is to create both mobile and web apps, it is important to use technologies that can share code between the two platforms. React Native allow developers to create cross platform apps, by reusing components that can work on all platforms. It is important to start with React Native because it can scale from Android/iOS to the web browser. Then, adding React on top of React Native can allow for more complex tasks. Redux will be used to keep track of the current state and to pass props to the React components.
 
