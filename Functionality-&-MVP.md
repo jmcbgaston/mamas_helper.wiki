@@ -7,6 +7,6 @@
 
 Bonus features:
 
-- [ ] Make the site mobile-friendly
-- [ ] Amazon API integration
+- [ ] Make the site mobile-friendly?
+- [ ] Amazon API integration?
 
