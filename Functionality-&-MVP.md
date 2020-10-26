@@ -7,6 +7,6 @@
 
 Bonus features:
 
-- [ ] Make the site mobile-friendly
-- [ ] Amazon API integration
+- [ ] Push notifications for task assignment/scheduled alarms
+- [ ] 'Mama's Helper 4 Kids' accounts that only can be assigned tasks
 
