@@ -16,13 +16,17 @@ All roles 'TBD'
 - Set up member roles
 
 ### October 26 (d1)
-- Set up user auth
-- Set up todo model skeleton
+- Set up User model and user auth routes, tested with Postman
+- Set up Task model, tested with Postman
+- Begin building out React frontend
 - Discuss necessary validations
 
 ### October 27 (d2)
-- Discuss routes and overall design of app
-- Finish up todo routes and validations
+- Add requirement edits to Task model and add Task/Requirement routes, TBA
+- Redraft user auth routes, tested on frontend
+- Design the Start My Day app flow
+- Finish React components for user auth and Start My Day
+- Finish MVP 1
 
 ### October 28 (d3)
 - Web optimization
