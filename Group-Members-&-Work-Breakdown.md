@@ -24,9 +24,7 @@ All roles 'TBD'
 ### October 27 (d2)
 - Add requirement edits to Task model and add Task/Requirement routes, TBA
 - Redraft user auth routes, tested on frontend
-- Design the Start My Day app flow
 - Finish React components for user auth and Start My Day
-- Finish MVP 1
 
 ### October 28 (d3)
 - Web optimization
