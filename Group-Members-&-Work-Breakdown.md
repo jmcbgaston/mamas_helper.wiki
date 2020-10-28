@@ -28,9 +28,9 @@ All roles 'TBD'
 - Finish draft of MVPs
 
 ### October 28 (d3)
--Finish user auth logic
--CSS work for user auth
--Finish and test Task and Requirement routes, add to Axios
+- Finish user auth logic
+- CSS styling
+- Finish and test Task and Requirement routes, add to Axios
 
 ### October 29 (d4)
 - Optimization continued
