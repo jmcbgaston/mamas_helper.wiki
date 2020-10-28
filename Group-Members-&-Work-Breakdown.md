@@ -22,13 +22,15 @@ All roles 'TBD'
 - Discuss necessary validations
 
 ### October 27 (d2)
-- Add requirement edits to Task model and add Task/Requirement routes, TBA
+- Add requirement edits to Task model and add Task/Requirement routes
 - Redraft user auth routes, tested on frontend
-- Finish React components for user auth and Start My Day
+- Finish React components for user auth
+- Finish draft of MVPs
 
 ### October 28 (d3)
-- Web optimization
-- Mobile optimization
+-Finish user auth logic
+-CSS work for user auth
+-Finish and test Task and Requirement routes, add to Axios
 
 ### October 29 (d4)
 - Optimization continued
