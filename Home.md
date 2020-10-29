@@ -10,5 +10,5 @@ Mama's Helper is a mobile optimized app that allows users to make sure they have
 - User authentication
 - User-friendly todo list
 - "Start your day" modal
-
+- Receive an email with your task data
 
