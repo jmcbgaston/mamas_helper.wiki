@@ -4,7 +4,7 @@ All roles 'TBD'
 
 * Daniel Ackroyd-Isales: team leader/Node specialist
 
-* Jason Zhen: frontend/React & React Native specialist
+* Jason Zhen: frontend/React specialist
 
 * Alvin Chong: backend/MongoDB specialist
 
@@ -28,9 +28,10 @@ All roles 'TBD'
 - Finish draft of MVPs
 
 ### October 28 (d3)
-- Finish user auth logic
+- Finish splash page and user auth
 - CSS styling
 - Finish and test Task and Requirement routes, add to Axios
+- Develop Start My Day components
 
 ### October 29 (d4)
 - Optimization continued
