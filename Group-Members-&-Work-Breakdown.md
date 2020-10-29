@@ -34,9 +34,9 @@ All roles 'TBD'
 - Develop Start My Day components
 
 ### October 29 (d4)
-- Optimization continued
-- Frontend css
-- Run tests
+- Develop Start My Day email functionality
+- Display saved tasks and requirements with React components
+- Add user selection of tasks to generate list of chosen tasks
 
 ### October 30 (d5)
 - Frontend css
