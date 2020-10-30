@@ -31,14 +31,14 @@ All roles 'TBD'
 ### October 28 (d3)
 - Finish splash page and user auth
 - CSS styling
-- Finish and test Task and Requirement routes, add to Axios
+- Develop Task and Requirement routes
 - Develop Start My Day components
 - Develop email functionality
 
 ### October 29 (d4)
 - Develop Start My Day email functionality
 - Test email functionality
-- Display saved tasks and requirements with React components
+- Tasks and requirements React components
 - Add user selection of tasks to generate list of chosen tasks
 
 ### October 30 (d5)
@@ -47,7 +47,6 @@ All roles 'TBD'
 - Add task selection to Start My Day
 - Style Task show and edit pages
 - Merge email functionality
-- Test
 - Mama's Helper presentation
 
 ### October 31 (Weekend)
