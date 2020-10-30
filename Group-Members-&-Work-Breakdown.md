@@ -46,7 +46,7 @@ All roles 'TBD'
 - Style Task show and edit pages
 - Merge email functionality
 - Test
-- Present site to class
+- Mama's Helper presentation
 
 ### October 31 (Weekend)
 - Final touches
