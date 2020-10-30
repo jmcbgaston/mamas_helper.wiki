@@ -1,6 +1,6 @@
 # Mama's Helper
 
-[Live Link](https://github.com/dackroydisales/mamashelper/wiki) - currently back to wiki page
+[Live Link](http://mamashelper.herokuapp.com/)
 
 Welcome to the Mama's Helper wiki!
 
