@@ -38,7 +38,6 @@ All roles 'TBD'
 - Test email functionality
 - Display saved tasks and requirements with React components
 - Add user selection of tasks to generate list of chosen tasks
-- Push to Heroku
 
 ### October 30 (d5)
 - CSS fixes
