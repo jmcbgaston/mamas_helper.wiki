@@ -4,7 +4,7 @@ Mama's Helper is a specialized task manager that breaks down a single task into 
 
 **Backend: MongoDB, Express, Node, SendGrid**
 
-MongoDB is a non-relational database that stores data in a document style on the cloud. Mama's Helper will require a users model (to store each registered user and their credentials) and a task model (to store tasks and their requirements). Express is a Node web framework that is used for creating web routes and handling HTTP requests. Node differs from JavaScript in that it is mainly used for backend development, while JavaScript is generally used for frontend development. The SendGrid API provides our site with the ability to send emails using information gathered from our database (recipient's email address, user tasks) as well as task selection through React.
+MongoDB is a non-relational database that stores data in a document style on the cloud. Mama's Helper will require a users model (to store each registered user and their credentials) and a task model (to store tasks and their requirements). Express is a Node web framework that is used for creating web routes and handling HTTP requests. Node differs from JavaScript in that it is mainly used for backend development, while JavaScript is generally used for frontend development. The SendGrid API provides our site with the ability to send emails using information gathered from our database (recipient's email address, user tasks) as well as task selection through React/Redux.
 
 Technical Challenges: 
 * Maintaining the MongoDB database of users and login-protected user task lists
