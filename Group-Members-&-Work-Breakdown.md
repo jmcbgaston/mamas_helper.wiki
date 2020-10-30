@@ -35,12 +35,15 @@ All roles 'TBD'
 
 ### October 29 (d4)
 - Develop Start My Day email functionality
+- Test email functionality
 - Display saved tasks and requirements with React components
 - Add user selection of tasks to generate list of chosen tasks
+- Push to Heroku
 
 ### October 30 (d5)
-- Frontend css
-- Run tests
+- CSS fixes
+...
+- Finish email functionality
 
 ### October 31 (Weekend)
 - Final touches
