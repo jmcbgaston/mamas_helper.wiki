@@ -7,6 +7,4 @@ Mama's Helper is built primarily using MERN stack - MongoDB, Express, React, and
 We will need to: 
    * Build a database to store user, task and requirements. 
    * Construct a Web Application with a "Vertical View" to mimic a mobile App. 
-   * Using Pastel Color for the design scheme 
-
-
+   * Use the SendGrid API to send emails with the selected tasks and requirements to the user's provided email address
