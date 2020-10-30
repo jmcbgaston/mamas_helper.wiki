@@ -2,7 +2,7 @@
 
 All roles 'TBD'
 
-* Daniel Ackroyd-Isales: team leader/Node specialist
+* Daniel Ackroyd-Isales: team leader/Node+Github specialist
 
 * Jason Zhen: frontend/React specialist
 
@@ -41,8 +41,11 @@ All roles 'TBD'
 
 ### October 30 (d5)
 - CSS fixes
-...
-- Finish email functionality
+- Several small patches/bugfixes
+- Add task selection to Start My Day
+- Style Task show and edit pages
+- Merge email functionality
+- Test
 
 ### October 31 (Weekend)
 - Final touches
