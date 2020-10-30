@@ -41,11 +41,12 @@ All roles 'TBD'
 
 ### October 30 (d5)
 - CSS fixes
-- Several small patches/bugfixes
+- Several small bugfixes
 - Add task selection to Start My Day
 - Style Task show and edit pages
 - Merge email functionality
 - Test
+- Present site to class
 
 ### October 31 (Weekend)
 - Final touches
