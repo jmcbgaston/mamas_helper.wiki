@@ -2,13 +2,13 @@
 
 All roles 'TBD'
 
-* Daniel Ackroyd-Isales: team leader/Node+Github specialist
+* Daniel Ackroyd-Isales: team leader/Github lead
 
-* Jason Zhen: frontend/React specialist
+* Jason Zhen: frontend/email feature lead
 
-* Alvin Chong: backend/MongoDB specialist
+* Alvin Chong: backend/MongoDB lead
 
-* Jose Gaston: routes/Express specialist
+* Jose Gaston: routes/Express lead
 
 ### October 25 (Weekend)
 - Members went through MERN tutorials
@@ -26,12 +26,14 @@ All roles 'TBD'
 - Redraft user auth routes, tested on frontend
 - Finish React components for user auth
 - Finish draft of MVPs
+- Develop email functionality
 
 ### October 28 (d3)
 - Finish splash page and user auth
 - CSS styling
 - Finish and test Task and Requirement routes, add to Axios
 - Develop Start My Day components
+- Develop email functionality
 
 ### October 29 (d4)
 - Develop Start My Day email functionality
