@@ -1,14 +1,12 @@
 ## Group Members & Work Breakdown
 
-All roles 'TBD'
+* Daniel Ackroyd-Isales: Team Leader
 
-* Daniel Ackroyd-Isales: team leader/Github lead
+* Jason Zhen: Frontend Lead
 
-* Jason Zhen: frontend/email feature lead
+* Jose Gaston: Backend Lead
 
-* Alvin Chong: backend/MongoDB lead
-
-* Jose Gaston: routes/Express lead
+* Alvin Chong: Flex
 
 ### October 25 (Weekend)
 - Members went through MERN tutorials
