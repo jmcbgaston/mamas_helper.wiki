@@ -2,11 +2,10 @@
 
 - [ ] Users can 'Start My Day' by selecting from their saved tasks (eg. make a cup of coffee) and receive a list of necessary requirements (eg. ground coffee, coffee maker, and coffee mug)
 - [ ] Receive an email with your chosen tasks and requirements
-- [ ] Create households and assign tasks to other household members
+- [ ] Allow for user accounts to be associated with a parent user on signup, and allow parent user to assign tasks to its assigned 'child users'
 - [ ] Track Your Progress showing daily/weekly/monthly task completion
 
 Bonus features:
 
 - [ ] Push notifications for task assignment/scheduled alarms
-- [ ] 'Mama's Helper 4 Kids' accounts that only can be assigned tasks
-
+- [ ] Chatroom allowing users to discuss organization and time management tips
